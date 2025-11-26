@@ -29,7 +29,7 @@ This project shows birthday messages step-by-step, plays music, decorates the ba
 ---
 
 ## 📁 Project Structure
-
+```
 Digital-Birthday-Surprise/
 │── index.html
 │── style.css
@@ -39,7 +39,7 @@ Digital-Birthday-Surprise/
 │ ├── decoration.jpg
 │ └── birthday-cake.png
 │── README.md
-
+```
 
 ---
 
