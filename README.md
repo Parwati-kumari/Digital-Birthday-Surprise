@@ -36,8 +36,8 @@ Digital-Birthday-Surprise/
 │── script.js
 │── birthday-song.mp3
 │── images/
-│     ├── decoration.jpg
-│     └── birthday-cake.png
+│ ├── decoration.jpg
+│ └── birthday-cake.png
 │── README.md
 
 
